@@ -1,0 +1,5 @@
+4
+a> b> c> d
+d> a> b> c
+c> b> a> d  
+b> a> c> d
